@@ -11,7 +11,7 @@ Esta guía reúne criterios de traducción y estilo al español que pueden aplic
 
 ## 1.2. Qué no es
 
-No es un diccionario ni una gramática, ni sustituye a las obras académicas de referencia ([capítulo 27](../calidad-y-colaboracion/27-fuentes-linguisticas-y-tecnicas.md)). Tampoco impone una variante regional, un tratamiento ni una postura sobre el lenguaje inclusivo: presenta las opciones, sus ventajas e inconvenientes, y una recomendación por defecto cuando existe una razonable.
+No es un diccionario ni una gramática, ni sustituye a las obras académicas de referencia ([capítulo 27](../calidad-y-colaboracion/27-fuentes-linguisticas-y-tecnicas.md)). Tampoco impone una variante regional, un tratamiento ni una postura sobre el lenguaje inclusivo: presenta las opciones, sus ventajas e inconvenientes, y una recomendación predeterminada cuando existe una razonable.
 
 ## 1.3. Cómo leer las reglas
 
@@ -20,7 +20,7 @@ Cada proyecto tiene necesidades distintas, por lo que las pautas se clasifican p
 | Etiqueta | Significado |
 |---|---|
 | **Norma** | Se aplica en todo proyecto, porque responde a la ortografía o la gramática del español, o evita errores técnicos. |
-| **Recomendación** | Es la opción por defecto. Puede omitirse con una razón documentada. |
+| **Recomendación** | Es la opción predeterminada. Puede omitirse con una razón documentada. |
 | **Opción** | Es una decisión legítima entre varias; cada proyecto elige y la registra en su perfil. |
 
 > **«Evitable» no significa «incorrecto».** En las tablas de ejemplos, la columna «Evitable» recoge formas que esta guía desaconseja por naturalidad, claridad o coherencia, pero no siempre son erróneas en cualquier contexto. Los comentarios que acompañan a los ejemplos ayudan a distinguir lo incorrecto de lo meramente desaconsejado.

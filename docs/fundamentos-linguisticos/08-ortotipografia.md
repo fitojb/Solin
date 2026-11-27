@@ -20,16 +20,16 @@ El español admite dos separadores decimales válidos: la **coma** (mayoritaria 
 
 - El orden en español es día, mes, año (`3/8/2026`, `03/08/2026`). Se evita el formato anglosajón mes/día salvo que la configuración regional lo exija.
 - En texto: «3 de agosto de 2026». Los nombres de días y meses se escriben con minúscula inicial.
-- **Opción:** formato de 24 horas (más habitual en España) o de 12 horas con *a. m.* / *p. m.* (frecuente en México y otras regiones).
-- Las abreviaturas *a. m.* y *p. m.* llevan espacio indivisible entre las letras.
+- **Opción:** formato de 24 horas (más habitual en España) o de 12 horas con *a. m.* / *p. m.* (frecuente en México y otras regiones).
+- Las abreviaturas *a. m.* y *p. m.* llevan espacio indivisible entre las letras.
 
 ## 8.4. Símbolos y unidades
 
-- Los símbolos de unidad **no llevan punto** y se separan de la cifra con espacio indivisible: `300 g`, `2500 mm`, `23 °C`.
-- El símbolo `%` se separa de la cifra: `315 %`.
+- Los símbolos de unidad **no llevan punto** y se separan de la cifra con espacio indivisible: `300 g`, `2500 mm`, `23 °C`.
+- El símbolo `%` se separa de la cifra: `315 %`.
 - Excepción: el grado de ángulo y las primas (`°`, `′`, `″`) van pegados: `270°`, `45′ 33″`.
 - Los símbolos no cambian en plural.
-- **Recomendación:** emplear por defecto el sistema métrico y, si el producto lo permite, dejar que la persona cambie las unidades.
+- **Recomendación:** emplear de forma predeterminada el sistema métrico y, si el producto lo permite, dejar que la persona cambie las unidades.
 - Las unidades se escriben con el sistema internacional salvo que el contexto exija otras.
 
 ## 8.5. Abreviaturas

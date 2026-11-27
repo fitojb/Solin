@@ -113,7 +113,7 @@ Véanse más ejemplos en el [Anexo D](../anexos/04-ejemplos-de-traduccion.md).
 | Situación | Recomendación |
 |---|---|
 | Persona concreta que usa formas no binarias | LND con las formas que indique (norma). |
-| Texto general de la interfaz | Opción del proyecto: LNI por defecto; LND si el proyecto o su público lo piden. |
+| Texto general de la interfaz | Opción del proyecto: LNI de forma predeterminada; LND si el proyecto o su público lo piden. |
 | Proyecto de comunidad, salud, educación u otros ámbitos que se declaran incluyentes | LND recomendado. |
 | Persona desconocida o genérica | LNI. |
 | Producto con textos muy breves o muy restringidos | LNI; el LND se reserva para los textos donde se nombra a una persona. |
