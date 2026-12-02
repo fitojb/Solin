@@ -5,11 +5,11 @@
  * Palette: Paris Review — warm cream paper, near-black ink, deep red
  * accent. Deliberately warm (low blue light) for comfortable reading.
  *
- * Body type:    Crimson Pro (book-face revival, made for long-form
- *               screen reading; carries Spanish accents gracefully).
- * Display type: Playfair Display (high-contrast transitional serif
- *               for headings and the title block).
- * Code:         JetBrains Mono.
+ * Body type:    Labrada (variable serif made for long-form screen
+ *               reading; carries Spanish accents gracefully).
+ * Display type: Langar (distinctive single-weight display face for
+ *               headings and the title block).
+ * Code:         Xanh Mono.
  *
  * Microtypography tailored to Romance languages (es, ca):
  *   - Hyphenation: automatic, with lang-aware quotes.
@@ -61,10 +61,10 @@
   --ifm-color-primary-lightest: #d26a63;
 
   /* Font stacks */
-  --ifm-font-family-base: 'Crimson Pro', Georgia, 'Times New Roman', serif;
-  --ifm-heading-font-family: 'Playfair Display', 'Cormorant Garamond',
+  --ifm-font-family-base: 'Labrada', Georgia, 'Times New Roman', serif;
+  --ifm-heading-font-family: 'Langar', 'Cormorant Garamond',
     Georgia, serif;
-  --ifm-font-family-monospace: 'JetBrains Mono', 'IBM Plex Mono', Consolas,
+  --ifm-font-family-monospace: 'Xanh Mono', 'IBM Plex Mono', Consolas,
     'Courier New', monospace;
 
   /* Solín-specific tokens */
