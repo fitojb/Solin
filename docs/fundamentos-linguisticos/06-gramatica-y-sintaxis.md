@@ -39,8 +39,11 @@ Las preposiciones no coinciden entre idiomas. Casos frecuentes:
 | Typical *for*… | Típico *para*… | Típico *de*… |
 | Connect *to* a network | Conectar *a* una red | Conectar *con* una red |
 | Different *to* zero | Diferente *a* cero | Diferente *de* cero |
+| Run the command *against* the application | Ejecutar la orden *contra* la aplicación | Ejecutar la orden *sobre* la aplicación |
 
 > **Matiz:** algunas de estas construcciones («convertir a», «conectar a») son frecuentes en el habla culta de ciertas regiones. Si un proyecto las admite, debe registrarlo.
+
+**Falsos amigos preposicionales: *against* ≠ «contra».** En informática, *against* se usa con frecuencia para indicar el objeto sobre el que se aplica una acción (*run a query against a database*, *run the tests against the new build*), sin ninguna idea de oposición. En español, «contra» expresa oposición o choque («luchar contra», «apoyarse contra la pared»), de modo que «ejecutar una orden contra una aplicación» suena como un ataque. Según el caso, se resuelve con «sobre», «en», «con» o «a», o reformulando la frase («ejecutar la orden con la aplicación como argumento»).
 
 **Omisión de preposiciones y artículos.** En el texto corrido y en la ayuda, no se suprimen. En espacios reducidos (menús, botones) puede hacerse con moderación ([capítulo 20](../localizacion/20-restricciones-de-espacio-y-abreviaturas.md)).
 

@@ -50,6 +50,9 @@ Cada ejemplo sigue el esquema **original → evitable → recomendado**.
 | Compatible with | Compatible a | Compatible con |
 | Depends on | Depende en | Depende de |
 | Make sure that… | Asegúrese que… | Asegúrese de que… |
+| To run an installed macOS daily build, open it twice or run this command against the application in a terminal. | Para ejecutar una compilación diaria de macOS instalada, ábrala dos veces o ejecute esta orden contra la aplicación en un terminal. | Para ejecutar una compilación diaria de macOS instalada, ábrala dos veces o ejecute esta orden sobre la aplicación en un terminal. |
+
+En el último ejemplo, *against* no expresa oposición, sino el objeto al que se aplica la orden; «contra» es un calco que en español suena a ataque (véase [6.4](../fundamentos-linguisticos/06-gramatica-y-sintaxis.md#64-preposiciones-y-artículos)).
 
 ## D.7. Mayúsculas
 
